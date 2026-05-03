@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/src/**)",
+      "PowerShell(Head -30)",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\src\\\\kosume_kentei1\\\\lib\\\\theme\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\src\\\\kosume_kentei1\\\\lib\\\\models\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\src\\\\kosume_kentei1\\\\lib\\\\providers\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\src\\\\kosume_kentei1\\\\lib\\\\data\\\\content\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\src\\\\kosume_kentei1\\\\lib\\\\screens\\\\study\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\src\\\\kosume_kentei1\\\\lib\\\\screens\\\\quiz\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\src\\\\kosume_kentei1\\\\lib\\\\screens\\\\glossary\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\src\\\\kosume_kentei1\\\\lib\\\\screens\\\\progress\")",
+      "PowerShell(New-Item -ItemType Directory -Force -Path \"c:\\\\src\\\\kosume_kentei1\\\\lib\\\\widgets\")",
+      "Bash(Get-ChildItem -Path \"c:\\\\src\\\\kosume_kentei1\\\\android\\\\app\\\\src\\\\main\" -Recurse)",
+      "Bash(Select-Object FullName)",
+      "PowerShell(New-Item -ItemType Directory -Path \"c:\\\\src\\\\kosume_kentei1\\\\assets\\\\icon\" -Force)",
+      "PowerShell(gh auth status)",
+      "PowerShell(New-Item -ItemType Directory -Path \"c:\\\\src\\\\kosume_kentei1\\\\.github\\\\workflows\" -Force)"
+    ]
+  }
+}
